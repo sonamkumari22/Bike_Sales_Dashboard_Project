@@ -22,4 +22,4 @@ This project analyzes bike buyers' data (1,000 customers) using Microsoft Excel.
 
 ## Files Included
 - [`BikeSalesData.xlsx`](BikeSalesData.xlsx) — Full Excel workbook (Cleaned Data, Pivot Tables, Purchase Rate calculations, Dashboard).
-- `BikeSalesDashboard.png` — Visual preview of the final dashboard.
+- `BikeSalesDashboard.png`!(BikeSalesDashboard.png)— Visual preview of the final dashboard.
