@@ -1,3 +1,4 @@
+<img width="1857" height="667" alt="BikeSalesDashboard" src="https://github.com/user-attachments/assets/e4b08365-8df5-483f-9c5f-1209ca3f1c6b" />
 # Bike Sales Dashboard Project
 
 ## Project Overview
