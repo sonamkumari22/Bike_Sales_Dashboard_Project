@@ -1,11 +1,10 @@
-<img width="1857" height="667" alt="BikeSalesDashboard" src="https://github.com/user-attachments/assets/e4b08365-8df5-483f-9c5f-1209ca3f1c6b" />
 # Bike Sales Dashboard Project
 
 ## Project Overview
 This project analyzes bike buyers' data (1,000 customers) using Microsoft Excel. The goal was to identify the key factors that influence whether a customer buys a bike—such as income, commute distance, age group, and number of cars.
 
 ## Dashboard Preview
-![Bike Sales Dashboard](BikeSalesDashboard.png)
+<img width="1857" height="667" alt="BikeSalesDashboard" src="https://github.com/user-attachments/assets/e4b08365-8df5-483f-9c5f-1209ca3f1c6b" />
 
 ## Tools Used
 - Microsoft Excel (Data Cleaning, Pivot Tables, Pivot Charts, Slicers, KPI Cards)
